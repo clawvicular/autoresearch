@@ -1,0 +1,17 @@
+Starting CPU demo training...
+
+==================================================
+TRAINING COMPLETE (CPU DEMO MODE)
+==================================================
+val_bpb:          1.971980
+training_seconds: 296.1
+total_seconds:    321.1
+peak_vram_mb:     49977.3
+mfu_percent:      35.97
+total_tokens_M:   495.5
+num_steps:        947
+num_params_M:     50.0
+depth:            8
+==================================================
+
+Bytecode compiled 8342 files in 7.73s

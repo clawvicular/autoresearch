@@ -1,0 +1,22 @@
+{
+  "improvements": [
+    {
+      "id": "meta_20260313_041747",
+      "name": "Experiment Results Widget",
+      "type": "visualization",
+      "description": "Add live experiment results to dashboard home",
+      "hypothesis": "Implementing Experiment Results Widget will improve Dashboard views per session",
+      "status": "proposed",
+      "difficulty": 2,
+      "proposed_at": "2026-03-13T04:17:47.270308",
+      "started_at": null,
+      "completed_at": null,
+      "result": null,
+      "impact_score": null
+    }
+  ],
+  "active_experiment": null,
+  "total_proposed": 1,
+  "total_completed": 0,
+  "success_rate": 0.0
+}

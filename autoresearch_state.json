@@ -1,0 +1,12 @@
+{
+  "status": "idle",
+  "current_gen": null,
+  "experiments": [],
+  "best_val_bpb": null,
+  "best_gen": null,
+  "logs": [
+    "[baseline] Starting baseline experiment...",
+    "[baseline] Experiment exited with code 0"
+  ],
+  "start_time": "2026-03-13T04:07:15.986Z"
+}

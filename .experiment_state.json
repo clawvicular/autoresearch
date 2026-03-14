@@ -1,0 +1,1545 @@
+{
+  "status": "idle",
+  "current_gen": 1028,
+  "best_val_bpb": 1.908474,
+  "experiments": [
+    {
+      "gen": 0,
+      "val_bpb": null,
+      "memory_gb": 0,
+      "status": "crash",
+      "description": "Baseline test",
+      "error": "Failed to parse metrics",
+      "timestamp": "2026-03-13T03:07:05.184990"
+    },
+    {
+      "gen": 0,
+      "val_bpb": 1.928965,
+      "memory_gb": 41.03681640625,
+      "status": "complete",
+      "description": "CPU demo baseline",
+      "metrics": {
+        "val_bpb": 1.928965,
+        "training_seconds": 303,
+        "peak_vram_mb": 42021.7,
+        "mfu_percent": 35.76,
+        "num_params_M": 49.5,
+        "depth": 8,
+        "num_steps": 960
+      },
+      "timestamp": "2026-03-13T03:07:28.615021",
+      "improved": true
+    },
+    {
+      "gen": 1,
+      "val_bpb": 1.913806,
+      "memory_gb": 45.92685546875,
+      "status": "complete",
+      "description": "Increase LR to 0.04",
+      "metrics": {
+        "val_bpb": 1.913806,
+        "training_seconds": 304.5,
+        "peak_vram_mb": 47029.1,
+        "mfu_percent": 40.74,
+        "num_params_M": 50.3,
+        "depth": 8,
+        "num_steps": 968
+      },
+      "timestamp": "2026-03-13T03:07:42.588586",
+      "improved": true
+    },
+    {
+      "gen": 2,
+      "val_bpb": 1.985048,
+      "memory_gb": 48.20048828125,
+      "status": "complete",
+      "description": "Switch to pure AdamW",
+      "metrics": {
+        "val_bpb": 1.985048,
+        "training_seconds": 308.4,
+        "peak_vram_mb": 49357.3,
+        "mfu_percent": 43.04,
+        "num_params_M": 49.2,
+        "depth": 8,
+        "num_steps": 965
+      },
+      "timestamp": "2026-03-13T03:07:46.939310",
+      "improved": false
+    },
+    {
+      "gen": 3,
+      "val_bpb": 1.942663,
+      "memory_gb": 44.5466796875,
+      "status": "complete",
+      "description": "Increase DEPTH to 12",
+      "metrics": {
+        "val_bpb": 1.942663,
+        "training_seconds": 305.8,
+        "peak_vram_mb": 45615.8,
+        "mfu_percent": 38.4,
+        "num_params_M": 49.5,
+        "depth": 8,
+        "num_steps": 941
+      },
+      "timestamp": "2026-03-13T03:07:51.352370",
+      "improved": false
+    },
+    {
+      "gen": 5,
+      "val_bpb": 1.910154,
+      "memory_gb": 47.580078125,
+      "status": "complete",
+      "description": "Verify bulletproof system",
+      "metrics": {
+        "val_bpb": 1.910154,
+        "training_seconds": 301.4,
+        "peak_vram_mb": 48722,
+        "mfu_percent": 39.11,
+        "num_params_M": 50.1,
+        "depth": 8,
+        "num_steps": 942
+      },
+      "timestamp": "2026-03-13T03:24:03.107959",
+      "improved": true
+    },
+    {
+      "gen": 0,
+      "val_bpb": null,
+      "memory_gb": 0,
+      "status": "timeout",
+      "description": "Baseline",
+      "error": "Experiment exceeded time limit",
+      "timestamp": "2026-03-13T03:34:41.548826"
+    },
+    {
+      "gen": 7,
+      "val_bpb": null,
+      "memory_gb": 0,
+      "status": "timeout",
+      "description": "Experiment 7",
+      "error": "Experiment exceeded time limit",
+      "timestamp": "2026-03-13T03:50:05.636539"
+    },
+    {
+      "gen": 0,
+      "val_bpb": 1.921974,
+      "memory_gb": 48.68662109375,
+      "status": "complete",
+      "description": "Baseline",
+      "metrics": {
+        "val_bpb": 1.921974,
+        "training_seconds": 297,
+        "peak_vram_mb": 49855.1,
+        "mfu_percent": 42.09,
+        "num_params_M": 49.4,
+        "depth": 8,
+        "num_steps": 964
+      },
+      "timestamp": "2026-03-13T03:57:21.226926",
+      "improved": false
+    },
+    {
+      "gen": 0,
+      "val_bpb": 1.929786,
+      "memory_gb": 39.97490234375,
+      "status": "complete",
+      "description": "Single experiment #0",
+      "metrics": {
+        "val_bpb": 1.929786,
+        "training_seconds": 302,
+        "peak_vram_mb": 40934.3,
+        "mfu_percent": 35.66,
+        "num_params_M": 50.6,
+        "depth": 8,
+        "num_steps": 951
+      },
+      "timestamp": "2026-03-13T04:04:45.599187",
+      "improved": false
+    },
+    {
+      "gen": 0,
+      "val_bpb": 1.97392,
+      "memory_gb": 45.41162109375,
+      "status": "complete",
+      "description": "Single experiment #0",
+      "metrics": {
+        "val_bpb": 1.97392,
+        "training_seconds": 300,
+        "peak_vram_mb": 46501.5,
+        "mfu_percent": 44.73,
+        "num_params_M": 50,
+        "depth": 8,
+        "num_steps": 942
+      },
+      "timestamp": "2026-03-13T04:07:07.057834",
+      "improved": false
+    },
+    {
+      "gen": 0,
+      "val_bpb": 1.914934,
+      "memory_gb": 40.84072265625,
+      "status": "complete",
+      "description": "Baseline experiment",
+      "metrics": {
+        "val_bpb": 1.914934,
+        "training_seconds": 303.7,
+        "peak_vram_mb": 41820.9,
+        "mfu_percent": 44.84,
+        "num_params_M": 50.9,
+        "depth": 8,
+        "num_steps": 955
+      },
+      "timestamp": "2026-03-13T04:07:36.728555",
+      "improved": false
+    },
+    {
+      "gen": 99,
+      "val_bpb": 1.986174,
+      "memory_gb": 45.696875,
+      "status": "complete",
+      "description": "Debug test",
+      "metrics": {
+        "val_bpb": 1.986174,
+        "training_seconds": 300.1,
+        "peak_vram_mb": 46793.6,
+        "mfu_percent": 43.74,
+        "num_params_M": 49.7,
+        "depth": 8,
+        "num_steps": 949
+      },
+      "timestamp": "2026-03-13T04:10:31.990438",
+      "improved": false
+    },
+    {
+      "gen": 1,
+      "val_bpb": 1.939453,
+      "memory_gb": 46.2017578125,
+      "status": "complete",
+      "description": "Test",
+      "metrics": {
+        "val_bpb": 1.939453,
+        "training_seconds": 297.8,
+        "peak_vram_mb": 47310.6,
+        "mfu_percent": 42.83,
+        "num_params_M": 49.3,
+        "depth": 8,
+        "num_steps": 966
+      },
+      "timestamp": "2026-03-13T04:12:14.348653",
+      "improved": false
+    },
+    {
+      "gen": 2,
+      "val_bpb": 1.952464,
+      "memory_gb": 44.03115234375,
+      "status": "complete",
+      "description": "Experiment 2",
+      "metrics": {
+        "val_bpb": 1.952464,
+        "training_seconds": 295.5,
+        "peak_vram_mb": 45087.9,
+        "mfu_percent": 36.2,
+        "num_params_M": 49.4,
+        "depth": 8,
+        "num_steps": 961
+      },
+      "timestamp": "2026-03-13T04:13:29.389497",
+      "improved": false
+    },
+    {
+      "gen": 0,
+      "val_bpb": 1.951428,
+      "memory_gb": 44.6978515625,
+      "status": "complete",
+      "description": "Baseline",
+      "metrics": {
+        "val_bpb": 1.951428,
+        "training_seconds": 303.4,
+        "peak_vram_mb": 45770.6,
+        "mfu_percent": 40.71,
+        "num_params_M": 49.3,
+        "depth": 8.0,
+        "num_steps": 970.0
+      },
+      "timestamp": "2026-03-13T04:21:25.696808",
+      "improved": false
+    },
+    {
+      "gen": 0,
+      "val_bpb": 1.964531,
+      "memory_gb": 41.91279296875,
+      "status": "complete",
+      "description": "Test baseline",
+      "metrics": {
+        "val_bpb": 1.964531,
+        "training_seconds": 304.0,
+        "peak_vram_mb": 42918.7,
+        "mfu_percent": 39.28,
+        "num_params_M": 50.0,
+        "depth": 8.0,
+        "num_steps": 959.0
+      },
+      "timestamp": "2026-03-13T04:48:30.157752",
+      "improved": false
+    },
+    {
+      "gen": 7,
+      "val_bpb": 1.919884,
+      "memory_gb": 40.2125,
+      "status": "complete",
+      "description": "Increase learning rate: LR = 0.05",
+      "metrics": {
+        "val_bpb": 1.919884,
+        "training_seconds": 299.5,
+        "peak_vram_mb": 41177.6,
+        "mfu_percent": 37.47,
+        "num_params_M": 50.8,
+        "depth": 8.0,
+        "num_steps": 951.0
+      },
+      "timestamp": "2026-03-13T05:00:18.828880",
+      "improved": false
+    },
+    {
+      "gen": 100,
+      "val_bpb": 1.935882,
+      "memory_gb": 40.119921875,
+      "status": "complete",
+      "description": "Try sinusoidal positional embeddings: Use sinusoidal positional encoding",
+      "metrics": {
+        "val_bpb": 1.935882,
+        "training_seconds": 305.5,
+        "peak_vram_mb": 41082.8,
+        "mfu_percent": 36.8,
+        "num_params_M": 49.2,
+        "depth": 8.0,
+        "num_steps": 948.0
+      },
+      "timestamp": "2026-03-13T05:05:03.388288",
+      "improved": false
+    },
+    {
+      "gen": 101,
+      "val_bpb": 1.918302,
+      "memory_gb": 48.38564453125,
+      "status": "complete",
+      "description": "Increase batch size: BATCH_SIZE = 512",
+      "metrics": {
+        "val_bpb": 1.918302,
+        "training_seconds": 299.0,
+        "peak_vram_mb": 49546.9,
+        "mfu_percent": 39.35,
+        "num_params_M": 49.7,
+        "depth": 8.0,
+        "num_steps": 954.0
+      },
+      "timestamp": "2026-03-13T05:08:20.609440",
+      "improved": false
+    },
+    {
+      "gen": 102,
+      "val_bpb": 1.909296,
+      "memory_gb": 46.597265625,
+      "status": "complete",
+      "description": "Increase batch size: BATCH_SIZE = 512",
+      "metrics": {
+        "val_bpb": 1.909296,
+        "training_seconds": 302.5,
+        "peak_vram_mb": 47715.6,
+        "mfu_percent": 38.86,
+        "num_params_M": 50.7,
+        "depth": 8.0,
+        "num_steps": 960.0
+      },
+      "timestamp": "2026-03-13T05:08:48.498230",
+      "improved": true
+    },
+    {
+      "gen": 103,
+      "val_bpb": 1.9167,
+      "memory_gb": 41.7595703125,
+      "status": "complete",
+      "description": "Increase learning rate: LR = 0.05",
+      "metrics": {
+        "val_bpb": 1.9167,
+        "training_seconds": 309.0,
+        "peak_vram_mb": 42761.8,
+        "mfu_percent": 40.64,
+        "num_params_M": 51.0,
+        "depth": 8.0,
+        "num_steps": 967.0
+      },
+      "timestamp": "2026-03-13T05:10:42.408511",
+      "improved": false
+    },
+    {
+      "gen": 104,
+      "val_bpb": 1.949469,
+      "memory_gb": 44.49267578125,
+      "status": "complete",
+      "description": "Try different optimizer",
+      "metrics": {
+        "val_bpb": 1.949469,
+        "training_seconds": 300.3,
+        "peak_vram_mb": 45560.5,
+        "mfu_percent": 43.31,
+        "num_params_M": 49.7,
+        "depth": 8.0,
+        "num_steps": 963.0
+      },
+      "timestamp": "2026-03-13T05:11:26.940323",
+      "improved": false
+    },
+    {
+      "gen": 105,
+      "val_bpb": 1.950299,
+      "memory_gb": 42.87431640625,
+      "status": "complete",
+      "description": "Try sinusoidal positional embeddings",
+      "metrics": {
+        "val_bpb": 1.950299,
+        "training_seconds": 300.0,
+        "peak_vram_mb": 43903.3,
+        "mfu_percent": 41.48,
+        "num_params_M": 49.0,
+        "depth": 8.0,
+        "num_steps": 945.0
+      },
+      "timestamp": "2026-03-13T05:11:48.708415",
+      "improved": false
+    },
+    {
+      "gen": 106,
+      "val_bpb": 1.925097,
+      "memory_gb": 47.08544921875,
+      "status": "complete",
+      "description": "Try different optimizer",
+      "metrics": {
+        "val_bpb": 1.925097,
+        "training_seconds": 309.2,
+        "peak_vram_mb": 48215.5,
+        "mfu_percent": 38.74,
+        "num_params_M": 50.6,
+        "depth": 8.0,
+        "num_steps": 956.0
+      },
+      "timestamp": "2026-03-13T05:13:35.423306",
+      "improved": false
+    },
+    {
+      "gen": 107,
+      "val_bpb": 1.960394,
+      "memory_gb": 39.47939453125,
+      "status": "complete",
+      "description": "Increase vocab size",
+      "metrics": {
+        "val_bpb": 1.960394,
+        "training_seconds": 307.4,
+        "peak_vram_mb": 40426.9,
+        "mfu_percent": 42.77,
+        "num_params_M": 49.9,
+        "depth": 8.0,
+        "num_steps": 968.0
+      },
+      "timestamp": "2026-03-13T05:14:14.410481",
+      "improved": false
+    },
+    {
+      "gen": 0,
+      "val_bpb": 1.927139,
+      "memory_gb": 45.549609375,
+      "status": "complete",
+      "description": "Baseline",
+      "metrics": {
+        "val_bpb": 1.927139,
+        "training_seconds": 301.7,
+        "peak_vram_mb": 46642.8,
+        "mfu_percent": 40.95,
+        "num_params_M": 50.1,
+        "depth": 8.0,
+        "num_steps": 967.0
+      },
+      "timestamp": "2026-03-13T05:15:21.809983",
+      "improved": false
+    },
+    {
+      "gen": 108,
+      "val_bpb": 1.946614,
+      "memory_gb": 44.369921875,
+      "status": "complete",
+      "description": "Add layer normalization",
+      "metrics": {
+        "val_bpb": 1.946614,
+        "training_seconds": 295.4,
+        "peak_vram_mb": 45434.8,
+        "mfu_percent": 35.3,
+        "num_params_M": 50.9,
+        "depth": 8.0,
+        "num_steps": 967.0
+      },
+      "timestamp": "2026-03-13T05:15:44.124729",
+      "improved": false
+    },
+    {
+      "gen": 109,
+      "val_bpb": 1.938148,
+      "memory_gb": 46.29873046875,
+      "status": "complete",
+      "description": "Add warmup",
+      "metrics": {
+        "val_bpb": 1.938148,
+        "training_seconds": 295.2,
+        "peak_vram_mb": 47409.9,
+        "mfu_percent": 37.34,
+        "num_params_M": 49.8,
+        "depth": 8.0,
+        "num_steps": 946.0
+      },
+      "timestamp": "2026-03-13T05:16:47.471062",
+      "improved": false
+    },
+    {
+      "gen": 110,
+      "val_bpb": 1.940792,
+      "memory_gb": 46.0046875,
+      "status": "complete",
+      "description": "Increase model depth",
+      "metrics": {
+        "val_bpb": 1.940792,
+        "training_seconds": 306.6,
+        "peak_vram_mb": 47108.8,
+        "mfu_percent": 40.09,
+        "num_params_M": 50.5,
+        "depth": 8.0,
+        "num_steps": 954.0
+      },
+      "timestamp": "2026-03-13T05:17:45.305721",
+      "improved": false
+    },
+    {
+      "gen": 110,
+      "val_bpb": 1.958491,
+      "memory_gb": 47.115234375,
+      "status": "complete",
+      "description": "Add warmup: Add LR warmup",
+      "metrics": {
+        "val_bpb": 1.958491,
+        "training_seconds": 300.9,
+        "peak_vram_mb": 48246.0,
+        "mfu_percent": 43.71,
+        "num_params_M": 50.9,
+        "depth": 8.0,
+        "num_steps": 961.0
+      },
+      "timestamp": "2026-03-13T05:18:07.522564",
+      "improved": false
+    },
+    {
+      "gen": 111,
+      "val_bpb": 1.940021,
+      "memory_gb": 46.0947265625,
+      "status": "complete",
+      "description": "Increase model depth",
+      "metrics": {
+        "val_bpb": 1.940021,
+        "training_seconds": 309.9,
+        "peak_vram_mb": 47201.0,
+        "mfu_percent": 43.34,
+        "num_params_M": 50.2,
+        "depth": 8.0,
+        "num_steps": 952.0
+      },
+      "timestamp": "2026-03-13T05:18:26.389680",
+      "improved": false
+    },
+    {
+      "gen": 112,
+      "val_bpb": 1.979806,
+      "memory_gb": 47.11298828125,
+      "status": "complete",
+      "description": "Add layer normalization: Add pre-norm layer norm",
+      "metrics": {
+        "val_bpb": 1.979806,
+        "training_seconds": 302.9,
+        "peak_vram_mb": 48243.7,
+        "mfu_percent": 43.21,
+        "num_params_M": 50.6,
+        "depth": 8.0,
+        "num_steps": 968.0
+      },
+      "timestamp": "2026-03-13T05:22:23.579312",
+      "improved": false
+    },
+    {
+      "gen": 113,
+      "val_bpb": 1.960374,
+      "memory_gb": 43.68818359375,
+      "status": "complete",
+      "description": "Increase batch size",
+      "metrics": {
+        "val_bpb": 1.960374,
+        "training_seconds": 300.3,
+        "peak_vram_mb": 44736.7,
+        "mfu_percent": 40.32,
+        "num_params_M": 49.2,
+        "depth": 8.0,
+        "num_steps": 969.0
+      },
+      "timestamp": "2026-03-13T05:22:57.611343",
+      "improved": false
+    },
+    {
+      "gen": 114,
+      "val_bpb": 1.942174,
+      "memory_gb": 46.08017578125,
+      "status": "complete",
+      "description": "Add layer normalization",
+      "metrics": {
+        "val_bpb": 1.942174,
+        "training_seconds": 307.5,
+        "peak_vram_mb": 47186.1,
+        "mfu_percent": 42.58,
+        "num_params_M": 50.2,
+        "depth": 8.0,
+        "num_steps": 946.0
+      },
+      "timestamp": "2026-03-13T05:23:18.947302",
+      "improved": false
+    },
+    {
+      "gen": 115,
+      "val_bpb": 1.973225,
+      "memory_gb": 44.90625,
+      "status": "complete",
+      "description": "Increase learning rate",
+      "metrics": {
+        "val_bpb": 1.973225,
+        "training_seconds": 306.2,
+        "peak_vram_mb": 45984.0,
+        "mfu_percent": 41.42,
+        "num_params_M": 50.2,
+        "depth": 8.0,
+        "num_steps": 946.0
+      },
+      "timestamp": "2026-03-13T05:23:40.014974",
+      "improved": false
+    },
+    {
+      "gen": 116,
+      "val_bpb": 1.920452,
+      "memory_gb": 43.16767578125,
+      "status": "complete",
+      "description": "Increase learning rate",
+      "metrics": {
+        "val_bpb": 1.920452,
+        "training_seconds": 305.5,
+        "peak_vram_mb": 44203.7,
+        "mfu_percent": 41.94,
+        "num_params_M": 49.8,
+        "depth": 8.0,
+        "num_steps": 958.0
+      },
+      "timestamp": "2026-03-13T05:24:26.944158",
+      "improved": false
+    },
+    {
+      "gen": 117,
+      "val_bpb": 1.981248,
+      "memory_gb": 39.82373046875,
+      "status": "complete",
+      "description": "Increase learning rate",
+      "metrics": {
+        "val_bpb": 1.981248,
+        "training_seconds": 307.5,
+        "peak_vram_mb": 40779.5,
+        "mfu_percent": 40.6,
+        "num_params_M": 50.8,
+        "depth": 8.0,
+        "num_steps": 961.0
+      },
+      "timestamp": "2026-03-13T05:25:08.913785",
+      "improved": false
+    },
+    {
+      "gen": 118,
+      "val_bpb": 1.933807,
+      "memory_gb": 43.43974609375,
+      "status": "complete",
+      "description": "Increase model depth",
+      "metrics": {
+        "val_bpb": 1.933807,
+        "training_seconds": 303.2,
+        "peak_vram_mb": 44482.3,
+        "mfu_percent": 43.65,
+        "num_params_M": 50.5,
+        "depth": 8.0,
+        "num_steps": 970.0
+      },
+      "timestamp": "2026-03-13T05:25:30.164391",
+      "improved": false
+    },
+    {
+      "gen": 119,
+      "val_bpb": 1.925813,
+      "memory_gb": 48.13466796875,
+      "status": "complete",
+      "description": "Increase learning rate: LR = 0.05",
+      "metrics": {
+        "val_bpb": 1.925813,
+        "training_seconds": 307.3,
+        "peak_vram_mb": 49289.9,
+        "mfu_percent": 39.9,
+        "num_params_M": 49.9,
+        "depth": 8.0,
+        "num_steps": 967.0
+      },
+      "timestamp": "2026-03-13T05:26:15.971752",
+      "improved": false
+    },
+    {
+      "gen": 120,
+      "val_bpb": 1.917842,
+      "memory_gb": 40.80576171875,
+      "status": "complete",
+      "description": "Increase learning rate",
+      "metrics": {
+        "val_bpb": 1.917842,
+        "training_seconds": 300.5,
+        "peak_vram_mb": 41785.1,
+        "mfu_percent": 35.47,
+        "num_params_M": 49.3,
+        "depth": 8.0,
+        "num_steps": 949.0
+      },
+      "timestamp": "2026-03-13T05:26:30.678752",
+      "improved": false
+    },
+    {
+      "gen": 121,
+      "val_bpb": 1.933999,
+      "memory_gb": 40.49736328125,
+      "status": "complete",
+      "description": "Increase model depth: DEPTH = 12",
+      "metrics": {
+        "val_bpb": 1.933999,
+        "training_seconds": 300.6,
+        "peak_vram_mb": 41469.3,
+        "mfu_percent": 42.09,
+        "num_params_M": 49.1,
+        "depth": 8.0,
+        "num_steps": 968.0
+      },
+      "timestamp": "2026-03-13T05:27:33.174882",
+      "improved": false
+    },
+    {
+      "gen": 122,
+      "val_bpb": 1.934688,
+      "memory_gb": 40.82548828125,
+      "status": "complete",
+      "description": "Try different optimizer",
+      "metrics": {
+        "val_bpb": 1.934688,
+        "training_seconds": 302.4,
+        "peak_vram_mb": 41805.3,
+        "mfu_percent": 35.75,
+        "num_params_M": 49.2,
+        "depth": 8.0,
+        "num_steps": 942.0
+      },
+      "timestamp": "2026-03-13T05:28:36.472195",
+      "improved": false
+    },
+    {
+      "gen": 0,
+      "val_bpb": 1.948126,
+      "memory_gb": 47.71298828125,
+      "status": "complete",
+      "description": "Baseline",
+      "metrics": {
+        "val_bpb": 1.948126,
+        "training_seconds": 299.9,
+        "peak_vram_mb": 48858.1,
+        "mfu_percent": 41.47,
+        "num_params_M": 49.2,
+        "depth": 8.0,
+        "num_steps": 948.0
+      },
+      "timestamp": "2026-03-13T05:30:08.047444",
+      "improved": false
+    },
+    {
+      "gen": 999,
+      "val_bpb": 1.917503,
+      "memory_gb": 47.72158203125,
+      "status": "complete",
+      "description": "Test",
+      "metrics": {
+        "val_bpb": 1.917503,
+        "training_seconds": 305.1,
+        "peak_vram_mb": 48866.9,
+        "mfu_percent": 44.67,
+        "num_params_M": 50.7,
+        "depth": 8.0,
+        "num_steps": 956.0
+      },
+      "timestamp": "2026-03-13T05:30:11.953391",
+      "improved": false
+    },
+    {
+      "gen": 124,
+      "val_bpb": 1.982173,
+      "memory_gb": 44.432421875,
+      "status": "complete",
+      "description": "Increase model depth",
+      "metrics": {
+        "val_bpb": 1.982173,
+        "training_seconds": 295.3,
+        "peak_vram_mb": 45498.8,
+        "mfu_percent": 44.96,
+        "num_params_M": 49.5,
+        "depth": 8.0,
+        "num_steps": 960.0
+      },
+      "timestamp": "2026-03-13T05:31:04.172954",
+      "improved": false
+    },
+    {
+      "gen": 125,
+      "val_bpb": 1.934949,
+      "memory_gb": 39.51865234375,
+      "status": "complete",
+      "description": "Increase batch size",
+      "metrics": {
+        "val_bpb": 1.934949,
+        "training_seconds": 297.4,
+        "peak_vram_mb": 40467.1,
+        "mfu_percent": 39.13,
+        "num_params_M": 50.2,
+        "depth": 8.0,
+        "num_steps": 959.0
+      },
+      "timestamp": "2026-03-13T05:32:37.795221",
+      "improved": false
+    },
+    {
+      "gen": 126,
+      "val_bpb": 1.985266,
+      "memory_gb": 48.08505859375,
+      "status": "complete",
+      "description": "Add warmup",
+      "metrics": {
+        "val_bpb": 1.985266,
+        "training_seconds": 296.4,
+        "peak_vram_mb": 49239.1,
+        "mfu_percent": 43.76,
+        "num_params_M": 50.1,
+        "depth": 8.0,
+        "num_steps": 946.0
+      },
+      "timestamp": "2026-03-13T05:33:59.281802",
+      "improved": false
+    },
+    {
+      "gen": 127,
+      "val_bpb": 1.95562,
+      "memory_gb": 45.6904296875,
+      "status": "complete",
+      "description": "Increase vocab size",
+      "metrics": {
+        "val_bpb": 1.95562,
+        "training_seconds": 309.9,
+        "peak_vram_mb": 46787.0,
+        "mfu_percent": 44.04,
+        "num_params_M": 50.1,
+        "depth": 8.0,
+        "num_steps": 949.0
+      },
+      "timestamp": "2026-03-13T05:34:32.000394",
+      "improved": false
+    },
+    {
+      "gen": 1000,
+      "val_bpb": 1.979984,
+      "memory_gb": 47.21240234375,
+      "status": "complete",
+      "description": "Add warmup",
+      "metrics": {
+        "val_bpb": 1.979984,
+        "training_seconds": 298.2,
+        "peak_vram_mb": 48345.5,
+        "mfu_percent": 41.37,
+        "num_params_M": 50.7,
+        "depth": 8.0,
+        "num_steps": 965.0
+      },
+      "timestamp": "2026-03-13T05:35:29.138846",
+      "improved": false
+    },
+    {
+      "gen": 1001,
+      "val_bpb": 1.923396,
+      "memory_gb": 39.71298828125,
+      "status": "complete",
+      "description": "Increase learning rate",
+      "metrics": {
+        "val_bpb": 1.923396,
+        "training_seconds": 303.6,
+        "peak_vram_mb": 40666.1,
+        "mfu_percent": 41.79,
+        "num_params_M": 49.0,
+        "depth": 8.0,
+        "num_steps": 968.0
+      },
+      "timestamp": "2026-03-13T05:35:50.118525",
+      "improved": false
+    },
+    {
+      "gen": 1002,
+      "val_bpb": 1.944761,
+      "memory_gb": 46.77158203125,
+      "status": "complete",
+      "description": "Add warmup",
+      "metrics": {
+        "val_bpb": 1.944761,
+        "training_seconds": 308.7,
+        "peak_vram_mb": 47894.1,
+        "mfu_percent": 36.64,
+        "num_params_M": 50.3,
+        "depth": 8.0,
+        "num_steps": 960.0
+      },
+      "timestamp": "2026-03-13T05:36:10.951057",
+      "improved": false
+    },
+    {
+      "gen": 1003,
+      "val_bpb": 1.982867,
+      "memory_gb": 42.891796875,
+      "status": "complete",
+      "description": "Increase learning rate",
+      "metrics": {
+        "val_bpb": 1.982867,
+        "training_seconds": 296.0,
+        "peak_vram_mb": 43921.2,
+        "mfu_percent": 35.05,
+        "num_params_M": 50.6,
+        "depth": 8.0,
+        "num_steps": 940.0
+      },
+      "timestamp": "2026-03-13T05:36:33.052789",
+      "improved": false
+    },
+    {
+      "gen": 1004,
+      "val_bpb": 1.971225,
+      "memory_gb": 43.44443359375,
+      "status": "complete",
+      "description": "Increase model depth",
+      "metrics": {
+        "val_bpb": 1.971225,
+        "training_seconds": 297.2,
+        "peak_vram_mb": 44487.1,
+        "mfu_percent": 37.33,
+        "num_params_M": 50.2,
+        "depth": 8.0,
+        "num_steps": 948.0
+      },
+      "timestamp": "2026-03-13T05:36:54.523553",
+      "improved": false
+    },
+    {
+      "gen": 1005,
+      "val_bpb": 1.944849,
+      "memory_gb": 43.22841796875,
+      "status": "complete",
+      "description": "Increase vocab size",
+      "metrics": {
+        "val_bpb": 1.944849,
+        "training_seconds": 300.3,
+        "peak_vram_mb": 44265.9,
+        "mfu_percent": 39.53,
+        "num_params_M": 49.9,
+        "depth": 8.0,
+        "num_steps": 960.0
+      },
+      "timestamp": "2026-03-13T13:36:07.777942",
+      "improved": false
+    },
+    {
+      "gen": 1006,
+      "val_bpb": 1.915596,
+      "memory_gb": 45.0427734375,
+      "status": "complete",
+      "description": "Try sinusoidal positional embeddings",
+      "metrics": {
+        "val_bpb": 1.915596,
+        "training_seconds": 301.3,
+        "peak_vram_mb": 46123.8,
+        "mfu_percent": 41.0,
+        "num_params_M": 49.4,
+        "depth": 8.0,
+        "num_steps": 945.0
+      },
+      "timestamp": "2026-03-13T13:36:28.616497",
+      "improved": false
+    },
+    {
+      "gen": 1007,
+      "val_bpb": 1.926023,
+      "memory_gb": 46.40224609375,
+      "status": "complete",
+      "description": "Increase learning rate",
+      "metrics": {
+        "val_bpb": 1.926023,
+        "training_seconds": 305.9,
+        "peak_vram_mb": 47515.9,
+        "mfu_percent": 39.16,
+        "num_params_M": 49.7,
+        "depth": 8.0,
+        "num_steps": 967.0
+      },
+      "timestamp": "2026-03-13T13:36:59.163811",
+      "improved": false
+    },
+    {
+      "gen": 1008,
+      "val_bpb": 1.909435,
+      "memory_gb": 42.53486328125,
+      "status": "complete",
+      "description": "Increase vocab size",
+      "metrics": {
+        "val_bpb": 1.909435,
+        "training_seconds": 304.7,
+        "peak_vram_mb": 43555.7,
+        "mfu_percent": 36.74,
+        "num_params_M": 49.6,
+        "depth": 8.0,
+        "num_steps": 959.0
+      },
+      "timestamp": "2026-03-13T13:37:20.029072",
+      "improved": false
+    },
+    {
+      "gen": 1009,
+      "val_bpb": 1.938871,
+      "memory_gb": 47.49169921875,
+      "status": "complete",
+      "description": "Add layer normalization",
+      "metrics": {
+        "val_bpb": 1.938871,
+        "training_seconds": 304.2,
+        "peak_vram_mb": 48631.5,
+        "mfu_percent": 41.88,
+        "num_params_M": 50.2,
+        "depth": 8.0,
+        "num_steps": 966.0
+      },
+      "timestamp": "2026-03-13T13:37:53.767800",
+      "improved": false
+    },
+    {
+      "gen": 59,
+      "val_bpb": 1.93625,
+      "memory_gb": 41.1814453125,
+      "status": "complete",
+      "description": "Next generation",
+      "metrics": {
+        "val_bpb": 1.93625,
+        "training_seconds": 300.1,
+        "peak_vram_mb": 42169.8,
+        "mfu_percent": 42.46,
+        "num_params_M": 49.9,
+        "depth": 8.0,
+        "num_steps": 963.0
+      },
+      "timestamp": "2026-03-13T14:15:45.654056",
+      "improved": false
+    },
+    {
+      "gen": 1010,
+      "val_bpb": 1.91142,
+      "memory_gb": 40.162109375,
+      "status": "complete",
+      "description": "Try sinusoidal positional embeddings",
+      "metrics": {
+        "val_bpb": 1.91142,
+        "training_seconds": 295.0,
+        "peak_vram_mb": 41126.0,
+        "mfu_percent": 39.31,
+        "num_params_M": 49.6,
+        "depth": 8.0,
+        "num_steps": 952.0
+      },
+      "timestamp": "2026-03-13T14:29:51.356341",
+      "improved": false
+    },
+    {
+      "gen": 1011,
+      "val_bpb": 1.926797,
+      "memory_gb": 46.5162109375,
+      "status": "complete",
+      "description": "Add layer normalization",
+      "metrics": {
+        "val_bpb": 1.926797,
+        "training_seconds": 295.8,
+        "peak_vram_mb": 47632.6,
+        "mfu_percent": 37.24,
+        "num_params_M": 50.2,
+        "depth": 8.0,
+        "num_steps": 957.0
+      },
+      "timestamp": "2026-03-13T14:30:26.668816",
+      "improved": false
+    },
+    {
+      "gen": 0,
+      "val_bpb": 1.966617,
+      "memory_gb": 46.12099609375,
+      "status": "complete",
+      "description": "Baseline",
+      "metrics": {
+        "val_bpb": 1.966617,
+        "training_seconds": 307.9,
+        "peak_vram_mb": 47227.9,
+        "mfu_percent": 40.75,
+        "num_params_M": 50.3,
+        "depth": 8.0,
+        "num_steps": 943.0
+      },
+      "timestamp": "2026-03-13T14:31:13.916265",
+      "improved": false
+    },
+    {
+      "gen": 1013,
+      "val_bpb": 1.970617,
+      "memory_gb": 41.73603515625,
+      "status": "complete",
+      "description": "Try sinusoidal positional embeddings",
+      "metrics": {
+        "val_bpb": 1.970617,
+        "training_seconds": 302.5,
+        "peak_vram_mb": 42737.7,
+        "mfu_percent": 37.05,
+        "num_params_M": 50.2,
+        "depth": 8.0,
+        "num_steps": 970.0
+      },
+      "timestamp": "2026-03-13T14:31:33.203606",
+      "improved": false
+    },
+    {
+      "gen": 1014,
+      "val_bpb": 1.946772,
+      "memory_gb": 40.3220703125,
+      "status": "complete",
+      "description": "Increase vocab size",
+      "metrics": {
+        "val_bpb": 1.946772,
+        "training_seconds": 307.7,
+        "peak_vram_mb": 41289.8,
+        "mfu_percent": 43.04,
+        "num_params_M": 49.1,
+        "depth": 8.0,
+        "num_steps": 950.0
+      },
+      "timestamp": "2026-03-13T14:32:01.668865",
+      "improved": false
+    },
+    {
+      "gen": 1014,
+      "val_bpb": 1.911524,
+      "memory_gb": 47.51533203125,
+      "status": "complete",
+      "description": "Add warmup",
+      "metrics": {
+        "val_bpb": 1.911524,
+        "training_seconds": 299.6,
+        "peak_vram_mb": 48655.7,
+        "mfu_percent": 35.47,
+        "num_params_M": 49.4,
+        "depth": 8.0,
+        "num_steps": 956.0
+      },
+      "timestamp": "2026-03-13T14:32:19.729952",
+      "improved": false
+    },
+    {
+      "gen": 1015,
+      "val_bpb": 1.922993,
+      "memory_gb": 43.17216796875,
+      "status": "complete",
+      "description": "Try sinusoidal positional embeddings",
+      "metrics": {
+        "val_bpb": 1.922993,
+        "training_seconds": 300.4,
+        "peak_vram_mb": 44208.3,
+        "mfu_percent": 37.55,
+        "num_params_M": 49.5,
+        "depth": 8.0,
+        "num_steps": 965.0
+      },
+      "timestamp": "2026-03-13T14:32:39.937491",
+      "improved": false
+    },
+    {
+      "gen": 1016,
+      "val_bpb": 1.96206,
+      "memory_gb": 39.12822265625,
+      "status": "complete",
+      "description": "Try sinusoidal positional embeddings",
+      "metrics": {
+        "val_bpb": 1.96206,
+        "training_seconds": 309.6,
+        "peak_vram_mb": 40067.3,
+        "mfu_percent": 40.03,
+        "num_params_M": 50.1,
+        "depth": 8.0,
+        "num_steps": 952.0
+      },
+      "timestamp": "2026-03-13T14:33:21.056709",
+      "improved": false
+    },
+    {
+      "gen": 1017,
+      "val_bpb": 1.986725,
+      "memory_gb": 44.350390625,
+      "status": "complete",
+      "description": "Increase vocab size",
+      "metrics": {
+        "val_bpb": 1.986725,
+        "training_seconds": 295.1,
+        "peak_vram_mb": 45414.8,
+        "mfu_percent": 35.2,
+        "num_params_M": 49.2,
+        "depth": 8.0,
+        "num_steps": 960.0
+      },
+      "timestamp": "2026-03-13T14:33:41.702611",
+      "improved": false
+    },
+    {
+      "gen": 1018,
+      "val_bpb": 1.928735,
+      "memory_gb": 47.95712890625,
+      "status": "complete",
+      "description": "Increase learning rate",
+      "metrics": {
+        "val_bpb": 1.928735,
+        "training_seconds": 300.2,
+        "peak_vram_mb": 49108.1,
+        "mfu_percent": 40.51,
+        "num_params_M": 50.5,
+        "depth": 8.0,
+        "num_steps": 946.0
+      },
+      "timestamp": "2026-03-13T14:34:02.024736",
+      "improved": false
+    },
+    {
+      "gen": 70,
+      "val_bpb": 1.982145,
+      "memory_gb": 44.323828125,
+      "status": "complete",
+      "description": "Test experiment",
+      "metrics": {
+        "val_bpb": 1.982145,
+        "training_seconds": 300.4,
+        "peak_vram_mb": 45387.6,
+        "mfu_percent": 38.73,
+        "num_params_M": 50.9,
+        "depth": 8.0,
+        "num_steps": 949.0
+      },
+      "timestamp": "2026-03-13T14:52:38.451012",
+      "improved": false
+    },
+    {
+      "gen": 71,
+      "val_bpb": 1.908474,
+      "memory_gb": 42.25732421875,
+      "status": "complete",
+      "description": "Verification test",
+      "metrics": {
+        "val_bpb": 1.908474,
+        "training_seconds": 297.4,
+        "peak_vram_mb": 43271.5,
+        "mfu_percent": 41.39,
+        "num_params_M": 50.6,
+        "depth": 8.0,
+        "num_steps": 945.0
+      },
+      "timestamp": "2026-03-13T14:53:43.381964",
+      "improved": true
+    },
+    {
+      "gen": 1019,
+      "val_bpb": 1.944194,
+      "memory_gb": 42.86357421875,
+      "status": "complete",
+      "description": "Add layer normalization",
+      "metrics": {
+        "val_bpb": 1.944194,
+        "training_seconds": 306.8,
+        "peak_vram_mb": 43892.3,
+        "mfu_percent": 44.12,
+        "num_params_M": 49.6,
+        "depth": 8.0,
+        "num_steps": 944.0
+      },
+      "timestamp": "2026-03-13T16:13:01.937957",
+      "improved": false
+    },
+    {
+      "gen": 1020,
+      "val_bpb": 1.970446,
+      "memory_gb": 46.13623046875,
+      "status": "complete",
+      "description": "Increase learning rate",
+      "metrics": {
+        "val_bpb": 1.970446,
+        "training_seconds": 297.9,
+        "peak_vram_mb": 47243.5,
+        "mfu_percent": 37.93,
+        "num_params_M": 50.6,
+        "depth": 8.0,
+        "num_steps": 965.0
+      },
+      "timestamp": "2026-03-13T16:13:21.305787",
+      "improved": false
+    },
+    {
+      "gen": 1021,
+      "val_bpb": 1.926263,
+      "memory_gb": 43.65009765625,
+      "status": "complete",
+      "description": "Try different optimizer",
+      "metrics": {
+        "val_bpb": 1.926263,
+        "training_seconds": 308.3,
+        "peak_vram_mb": 44697.7,
+        "mfu_percent": 41.92,
+        "num_params_M": 50.5,
+        "depth": 8.0,
+        "num_steps": 949.0
+      },
+      "timestamp": "2026-03-13T16:13:40.374027",
+      "improved": false
+    },
+    {
+      "gen": 0,
+      "val_bpb": 1.949672,
+      "memory_gb": 42.18857421875,
+      "status": "complete",
+      "description": "Baseline",
+      "metrics": {
+        "val_bpb": 1.949672,
+        "training_seconds": 308.1,
+        "peak_vram_mb": 43201.1,
+        "mfu_percent": 37.32,
+        "num_params_M": 50.7,
+        "depth": 8.0,
+        "num_steps": 941.0
+      },
+      "timestamp": "2026-03-13T16:14:23.450908",
+      "improved": false
+    },
+    {
+      "gen": 1023,
+      "val_bpb": 1.979801,
+      "memory_gb": 42.87099609375,
+      "status": "complete",
+      "description": "Try sinusoidal positional embeddings",
+      "metrics": {
+        "val_bpb": 1.979801,
+        "training_seconds": 295.8,
+        "peak_vram_mb": 43899.9,
+        "mfu_percent": 36.36,
+        "num_params_M": 50.2,
+        "depth": 8.0,
+        "num_steps": 967.0
+      },
+      "timestamp": "2026-03-13T16:14:34.371411",
+      "improved": false
+    },
+    {
+      "gen": 1024,
+      "val_bpb": 1.938767,
+      "memory_gb": 43.9833984375,
+      "status": "complete",
+      "description": "Increase vocab size",
+      "metrics": {
+        "val_bpb": 1.938767,
+        "training_seconds": 300.3,
+        "peak_vram_mb": 45039.0,
+        "mfu_percent": 42.81,
+        "num_params_M": 49.4,
+        "depth": 8.0,
+        "num_steps": 953.0
+      },
+      "timestamp": "2026-03-13T16:33:20.002681",
+      "improved": false
+    },
+    {
+      "gen": 1025,
+      "val_bpb": 1.938725,
+      "memory_gb": 39.4013671875,
+      "status": "complete",
+      "description": "Try sinusoidal positional embeddings",
+      "metrics": {
+        "val_bpb": 1.938725,
+        "training_seconds": 297.2,
+        "peak_vram_mb": 40347.0,
+        "mfu_percent": 44.78,
+        "num_params_M": 49.8,
+        "depth": 8.0,
+        "num_steps": 961.0
+      },
+      "timestamp": "2026-03-13T16:33:39.072665",
+      "improved": false
+    },
+    {
+      "gen": 1026,
+      "val_bpb": 1.9859,
+      "memory_gb": 45.53720703125,
+      "status": "complete",
+      "description": "Try different optimizer",
+      "metrics": {
+        "val_bpb": 1.9859,
+        "training_seconds": 295.8,
+        "peak_vram_mb": 46630.1,
+        "mfu_percent": 39.45,
+        "num_params_M": 49.2,
+        "depth": 8.0,
+        "num_steps": 950.0
+      },
+      "timestamp": "2026-03-13T16:33:58.421647",
+      "improved": false
+    },
+    {
+      "gen": 1027,
+      "val_bpb": 1.971766,
+      "memory_gb": 46.95205078125,
+      "status": "complete",
+      "description": "Try sinusoidal positional embeddings",
+      "metrics": {
+        "val_bpb": 1.971766,
+        "training_seconds": 297.7,
+        "peak_vram_mb": 48078.9,
+        "mfu_percent": 39.4,
+        "num_params_M": 49.9,
+        "depth": 8.0,
+        "num_steps": 951.0
+      },
+      "timestamp": "2026-03-13T16:34:17.760578",
+      "improved": false
+    },
+    {
+      "gen": 1028,
+      "val_bpb": 1.97198,
+      "memory_gb": 48.80595703125,
+      "status": "complete",
+      "description": "Add layer normalization",
+      "metrics": {
+        "val_bpb": 1.97198,
+        "training_seconds": 296.1,
+        "peak_vram_mb": 49977.3,
+        "mfu_percent": 35.97,
+        "num_params_M": 50.0,
+        "depth": 8.0,
+        "num_steps": 947.0
+      },
+      "timestamp": "2026-03-13T16:34:37.249250",
+      "improved": false
+    }
+  ],
+  "start_time": "2026-03-13T16:34:27.398265",
+  "logs": [
+    "[03:07:05] Gen 0: crash - val_bpb: None",
+    "[03:07:28] Gen 0: complete - val_bpb: 1.928965",
+    "[03:07:42] Gen 1: complete - val_bpb: 1.913806",
+    "[03:07:46] Gen 2: complete - val_bpb: 1.985048",
+    "[03:07:51] Gen 3: complete - val_bpb: 1.942663",
+    "[03:24:03] Gen 5: complete - val_bpb: 1.910154",
+    "[03:34:41] Gen 0: timeout - val_bpb: None",
+    "[03:50:05] Gen 7: timeout - val_bpb: None",
+    "[03:57:21] Gen 0: complete - val_bpb: 1.921974",
+    "[04:04:45] Gen 0: complete - val_bpb: 1.929786",
+    "[04:07:07] Gen 0: complete - val_bpb: 1.97392",
+    "[04:07:36] Gen 0: complete - val_bpb: 1.914934",
+    "[04:10:31] Gen 99: complete - val_bpb: 1.986174",
+    "[04:12:14] Gen 1: complete - val_bpb: 1.939453",
+    "[4:13:07 AM] Starting experiment #2...",
+    "[04:13:29] Gen 2: complete - val_bpb: 1.952464",
+    "[4:13:37 AM] Auto mode: 100 experiments",
+    "[4:20:58 AM] Starting baseline...",
+    "[04:21:25] Gen 0: complete - val_bpb: 1.951428",
+    "[04:48:30] Gen 0: complete - val_bpb: 1.964531",
+    "[05:00:18] Gen 7: complete - val_bpb: 1.919884",
+    "[05:05:03] Gen 100: complete - val_bpb: 1.935882",
+    "[05:08:20] Gen 101: complete - val_bpb: 1.918302",
+    "[05:08:48] Gen 102: complete - val_bpb: 1.909296",
+    "[05:10:42] Gen 103: complete - val_bpb: 1.9167",
+    "[05:11:26] Gen 104: complete - val_bpb: 1.949469",
+    "[05:11:48] Gen 105: complete - val_bpb: 1.950299",
+    "[05:13:35] Gen 106: complete - val_bpb: 1.925097",
+    "[05:14:14] Gen 107: complete - val_bpb: 1.960394",
+    "[05:15:21] Gen 0: complete - val_bpb: 1.927139",
+    "[05:15:44] Gen 108: complete - val_bpb: 1.946614",
+    "[05:16:47] Gen 109: complete - val_bpb: 1.938148",
+    "[05:17:45] Gen 110: complete - val_bpb: 1.940792",
+    "[05:18:07] Gen 110: complete - val_bpb: 1.958491",
+    "[05:18:26] Gen 111: complete - val_bpb: 1.940021",
+    "[05:22:23] Gen 112: complete - val_bpb: 1.979806",
+    "[05:22:57] Gen 113: complete - val_bpb: 1.960374",
+    "[05:23:18] Gen 114: complete - val_bpb: 1.942174",
+    "[05:23:40] Gen 115: complete - val_bpb: 1.973225",
+    "[05:24:26] Gen 116: complete - val_bpb: 1.920452",
+    "[05:25:08] Gen 117: complete - val_bpb: 1.981248",
+    "[05:25:30] Gen 118: complete - val_bpb: 1.933807",
+    "[05:26:15] Gen 119: complete - val_bpb: 1.925813",
+    "[05:26:30] Gen 120: complete - val_bpb: 1.917842",
+    "[05:27:33] Gen 121: complete - val_bpb: 1.933999",
+    "[05:28:36] Gen 122: complete - val_bpb: 1.934688",
+    "[05:30:08] Gen 0: complete - val_bpb: 1.948126",
+    "[05:30:11] Gen 999: complete - val_bpb: 1.917503",
+    "[05:31:04] Gen 124: complete - val_bpb: 1.982173",
+    "[05:32:37] Gen 125: complete - val_bpb: 1.934949",
+    "[05:33:59] Gen 126: complete - val_bpb: 1.985266",
+    "[05:34:32] Gen 127: complete - val_bpb: 1.95562",
+    "[05:35:29] Gen 1000: complete - val_bpb: 1.979984",
+    "[05:35:50] Gen 1001: complete - val_bpb: 1.923396",
+    "[05:36:10] Gen 1002: complete - val_bpb: 1.944761",
+    "[05:36:33] Gen 1003: complete - val_bpb: 1.982867",
+    "[05:36:54] Gen 1004: complete - val_bpb: 1.971225",
+    "[13:36:07] Gen 1005: complete - val_bpb: 1.944849",
+    "[13:36:28] Gen 1006: complete - val_bpb: 1.915596",
+    "[13:36:59] Gen 1007: complete - val_bpb: 1.926023",
+    "[13:37:20] Gen 1008: complete - val_bpb: 1.909435",
+    "[13:37:53] Gen 1009: complete - val_bpb: 1.938871",
+    "[14:15:45] Gen 59: complete - val_bpb: 1.93625",
+    "[14:29:51] Gen 1010: complete - val_bpb: 1.91142",
+    "[14:30:26] Gen 1011: complete - val_bpb: 1.926797",
+    "[14:31:13] Gen 0: complete - val_bpb: 1.966617",
+    "[14:31:33] Gen 1013: complete - val_bpb: 1.970617",
+    "[14:32:01] Gen 1014: complete - val_bpb: 1.946772",
+    "[14:32:19] Gen 1014: complete - val_bpb: 1.911524",
+    "[14:32:39] Gen 1015: complete - val_bpb: 1.922993",
+    "[14:33:21] Gen 1016: complete - val_bpb: 1.96206",
+    "[14:33:41] Gen 1017: complete - val_bpb: 1.986725",
+    "[14:34:02] Gen 1018: complete - val_bpb: 1.928735",
+    "[14:52:38] Gen 70: complete - val_bpb: 1.982145",
+    "[14:53:43] Gen 71: complete - val_bpb: 1.908474",
+    "[16:13:01] Gen 1019: complete - val_bpb: 1.944194",
+    "[16:13:21] Gen 1020: complete - val_bpb: 1.970446",
+    "[16:13:40] Gen 1021: complete - val_bpb: 1.926263",
+    "[16:14:23] Gen 0: complete - val_bpb: 1.949672",
+    "[16:14:34] Gen 1023: complete - val_bpb: 1.979801",
+    "[16:33:20] Gen 1024: complete - val_bpb: 1.938767",
+    "[16:33:39] Gen 1025: complete - val_bpb: 1.938725",
+    "[16:33:58] Gen 1026: complete - val_bpb: 1.9859",
+    "[16:34:17] Gen 1027: complete - val_bpb: 1.971766",
+    "[16:34:37] Gen 1028: complete - val_bpb: 1.97198"
+  ],
+  "target_experiments": 3
+}
